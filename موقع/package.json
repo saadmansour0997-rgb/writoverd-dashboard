@@ -1,0 +1,35 @@
+{
+  "name": "writoverd-dashboard",
+  "version": "1.0.0",
+  "description": "لوحة تحكم متقدمة لإدارة الأعضاء وقنوات YouTube - Advanced Dashboard for Managing Team Members and YouTube Channels",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": [
+    "dashboard",
+    "team-management",
+    "youtube-channels",
+    "writoverd",
+    "management-system",
+    "إدارة الفريق",
+    "إدارة القنوات"
+  ],
+  "author": "Writoverd Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/writoverd-dashboard.git"
+  },
+  "keywords": [
+    "dashboard",
+    "management",
+    "team",
+    "youtube",
+    "cloud-sync"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

@@ -1,0 +1,84 @@
+# خطوات سريعة لرفع المشروع على GitHub 🚀
+
+## الخطوة 1️⃣: تسجيل الدخول على GitHub
+1. اذهب إلى https://github.com
+2. سجل دخول أو أنشئ حساب جديد
+
+## الخطوة 2️⃣: إنشاء Repository جديد
+1. اضغط على ( + ) في الأعلى اليمين
+2. اختر "New repository"
+
+### ملء البيانات:
+- **Repository name**: writoverd-dashboard
+- **Description**: Advanced Dashboard for Managing Team Members and YouTube Channels
+- **Public** ✅ (اختر عام)
+- **Add a README file** ☐ (لا تختره، لديك واحد)
+- **Choose a license**: MIT
+
+3. اضغط "Create repository"
+
+## الخطوة 3️⃣: رفع الملفات
+
+### الطريقة السهلة (عبر الويب):
+1. في صفحة المستودع الجديد، اضغط "Add file"
+2. اختر "Upload files"
+3. اسحب هذه الملفات:
+   - index.html
+   - script.js
+   - styles.css
+   - .gitignore
+   - package.json
+   - README.md
+   - SETUP.md
+   - LICENSE
+   - CONTRIBUTING.md
+   - .prettierrc
+
+4. اكتب الرسالة: "Initial commit: Add Writoverd Dashboard"
+5. اضغط "Commit changes"
+
+## الخطوة 4️⃣: تشغيل موقعك على الإنترنت (GitHub Pages)
+
+1. اذهب إلى Settings (الإعدادات)
+2. اختر Pages من اليسار
+3. تحت Source، اختر:
+   - Branch: main
+   - Folder: / (root)
+4. اضغط Save
+
+**سيكون موقعك على:**
+```
+https://YOUR_USERNAME.github.io/writoverd-dashboard
+```
+
+## ✅ تم!
+
+الآن لديك:
+- ✓ مستودع على GitHub
+- ✓ موقع حي على الإنترنت
+- ✓ أكواد منظمة وموثقة
+- ✓ إمكانية المشاركة مع الآخرين
+
+## 💡 نصائح إضافية
+
+### مشاركة المشروع:
+```
+https://github.com/YOUR_USERNAME/writoverd-dashboard
+```
+
+### شارك الموقع الحي:
+```
+https://YOUR_USERNAME.github.io/writoverd-dashboard
+```
+
+### للتحديثات المستقبلية:
+استخدم Git عبر terminal (تعليمات متقدمة في SETUP.md)
+
+---
+
+**تم إعداد المشروع بنجاح!** 🎉
+
+للمزيد من التفاصيل، اقرأ:
+- README.md - معلومات عن المشروع
+- SETUP.md - تعليمات تفصيلية
+- CONTRIBUTING.md - دليل المساهمة

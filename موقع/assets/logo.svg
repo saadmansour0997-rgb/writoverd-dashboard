@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#c6067f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b1a5c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="200" height="200" fill="url(#grad)" rx="30"/>
+  <!-- White circle background -->
+  <circle cx="100" cy="100" r="75" fill="white"/>
+  <!-- Pen strokes design -->
+  <g fill="none" stroke="url(#grad)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- First pen stroke -->
+    <path d="M 60 140 Q 80 80 110 60" />
+    <!-- Second pen stroke -->
+    <path d="M 70 125 Q 100 75 140 50" />
+    <!-- Pen tips -->
+    <circle cx="110" cy="60" r="8" fill="url(#grad)"/>
+    <circle cx="140" cy="50" r="8" fill="url(#grad)"/>
+    <!-- Connection dots -->
+    <circle cx="60" cy="140" r="6" fill="url(#grad)"/>
+    <circle cx="70" cy="125" r="6" fill="url(#grad)"/>
+  </g>
+</svg>
